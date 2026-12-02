@@ -2,6 +2,11 @@
 
 > *Wear Elegance. Live Luxury.*
 
+## 🌐 Live Deployment Links
+- **🛍️ Live Website (Vercel)**: https://luxe-threads-5cy79t0mo-nv-40a1.vercel.app
+- **⚙️ Live Backend API (Render)**: https://luxe-threads-7dkj.onrender.com
+- **💓 API Health Check**: https://luxe-threads-7dkj.onrender.com/api/health
+
 ## 🌟 Project Overview
 
 **LUXE THREADS** is a modern, full-stack luxury fashion online store built with a clean, gallery-inspired design. It pairs classic serif headings (`Playfair Display`) with crisp modern body text (`Raleway`) on warm ivory and deep black surfaces, tailored for shoppers in India (`INR ₹`).
