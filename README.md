@@ -42,6 +42,7 @@
 
 ```text
 luxe-threads/
+├── stitch-design/             # 🎨 Original Google Stitch UI exports & design system
 ├── frontend/                  # ⚛️ React + Vite + Tailwind CSS website
 │   ├── src/
 │   │   ├── api/               # 🌐 Backend API helper (VITE_API_URL)

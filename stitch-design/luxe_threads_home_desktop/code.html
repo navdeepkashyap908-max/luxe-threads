@@ -1,0 +1,625 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUXE THREADS — Wear Elegance. Live Luxury.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-black': '#111111',
+        'warm-ivory': '#F8F5EF',
+        'off-white': '#FAF9F6',
+        'champagne-gold': '#C6A76B',
+        'charcoal': '#242424',
+        'soft-beige': '#E8E2D8',
+        'primary': '#111111',
+        'on-primary': '#FAF9F6',
+        'secondary': '#F8F5EF',
+        'on-secondary': '#242424',
+        'accent': '#C6A76B',
+        'on-accent': '#111111',
+        'surface': '#FAF9F6',
+        'on-surface': '#242424',
+        'surface-container': '#F8F5EF',
+        'on-surface-container': '#242424',
+        'surface-container-high': '#F3F0EA',
+        'on-surface-variant': '#5F5E5A',
+        'outline': '#E8E2D8',
+        'outline-strong': '#C9C6C1',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#2D5A3C',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['42px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'image-zoom': '350ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-surface text-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Promotional Announcement Bar -->
+    <div class="bg-primary text-on-primary py-2.5 px-4 lg:px-page-margin border-b border-charcoal">
+      <div class="max-w-[1400px] mx-auto flex flex-wrap items-center justify-between gap-2">
+        <p class="font-label text-label-sm uppercase text-on-primary" data-design-text-token="label-sm">
+          Complimentary Express Delivery Across India Above ₹9,999
+        </p>
+        <p class="hidden sm:block font-label text-label-sm uppercase text-champagne-gold" data-design-text-token="label-sm">
+          UPI · Cards · NetBanking · Cash on Delivery
+        </p>
+      </div>
+    </div>
+
+    <!-- 2-8. Header & Navigation -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+      <div class="max-w-[1400px] mx-auto px-4 lg:px-page-margin py-4 flex items-center justify-between gap-6">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex flex-col shrink-0">
+          <span class="font-display text-headline-md text-on-surface tracking-widest uppercase" data-design-text-token="headline-md">LUXE THREADS</span>
+          <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-widest" data-design-text-token="label-sm">Wear Elegance. Live Luxury.</span>
+        </a>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7">
+          <a href="#men" class="font-label text-label-lg uppercase text-on-surface hover:text-on-surface-variant transition-colors duration-state-change" data-design-text-token="label-lg">Men</a>
+          <a href="#women" class="font-label text-label-lg uppercase text-on-surface hover:text-on-surface-variant transition-colors duration-state-change" data-design-text-token="label-lg">Women</a>
+          <a href="#kids" class="font-label text-label-lg uppercase text-on-surface hover:text-on-surface-variant transition-colors duration-state-change" data-design-text-token="label-lg">Kids</a>
+          <a href="#new-arrivals" class="font-label text-label-lg uppercase text-on-surface hover:text-on-surface-variant transition-colors duration-state-change" data-design-text-token="label-lg">Collections</a>
+          <a href="#atelier" class="font-label text-label-lg uppercase text-on-surface hover:text-on-surface-variant transition-colors duration-state-change" data-design-text-token="label-lg">Atelier</a>
+        </nav>
+
+        <!-- Search + Utility Icons -->
+        <div class="flex items-center gap-3">
+          <div class="relative hidden md:block w-64">
+            <span aria-hidden="true" class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">search</span>
+            <input id="desktop-search-input" type="search" placeholder="Search silk, bandhgala, kurtis..." aria-label="Search products" class="w-full pl-9 pr-3 py-2 bg-surface-container border border-outline rounded-none font-body text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary focus:ring-0">
+            <div id="search-suggestions" class="hidden absolute left-0 right-0 top-full mt-1 bg-surface border border-outline-strong z-50 p-3">
+              <p class="font-label text-label-sm uppercase text-on-surface-variant pb-2" data-design-text-token="label-sm">Trending Searches</p>
+              <ul class="flex flex-col gap-1.5">
+                <li><button type="button" class="w-full text-left font-body text-body-sm text-on-surface hover:text-on-surface-variant py-1">Mulberry Silk Kurtis</button></li>
+                <li><button type="button" class="w-full text-left font-body text-body-sm text-on-surface hover:text-on-surface-variant py-1">Ivory Linen Bandhgala</button></li>
+                <li><button type="button" class="w-full text-left font-body text-body-sm text-on-surface hover:text-on-surface-variant py-1">Kids Festive Kurta Set</button></li>
+              </ul>
+            </div>
+          </div>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Account" class="inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface border border-outline rounded-full hover:border-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">person</span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Wishlist" class="relative inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface border border-outline rounded-full hover:border-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">favorite</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-4 h-4 px-1 bg-accent text-on-accent rounded-full font-mono text-label-sm tabular-nums" aria-hidden="true">3</span>
+          </button>
+
+          <button data-component-id="button-icon-bag" data-component-type="button" data-component-variant="icon" type="button" aria-label="Shopping Bag" class="relative inline-flex items-center justify-center w-10 h-10 bg-primary text-on-primary border border-primary rounded-full hover:bg-charcoal transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+            <span id="bag-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-4 h-4 px-1 bg-accent text-on-accent rounded-full font-mono text-label-sm tabular-nums" aria-hidden="true">2</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 9-10. Editorial Hero Banner -->
+      <section class="relative bg-primary text-on-primary overflow-hidden">
+        <div class="relative min-h-[540px] lg:h-[640px] w-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAw5AEbzjlCeNhSAaWovsoN1wJJ2QWeerIMNHs-pDxXPCTqun3XFzV3Z5s3-BfiR6tyffrqfwFwKZOAzOhqOC24pTOwVsCxT_BiG08TZ12dfqs-d2Q8tSM-xaVjUstRzO3Vgr_GIqkXYkcU2jDWgiBL1hGahT8fy13bWENmSc4d0FIrSEjo0iCa25H-PBWuS4CQh50YPtPMMytjGGfnvaLHly5e5J6_KJjTJYPlGQBDVbsvfl4VNY0h" alt="LUXE THREADS Autumn Winter Couture Campaign" class="w-full h-full object-cover object-center">
+          <div class="absolute inset-0 bg-deep-black/75"></div>
+          <div class="absolute inset-0 max-w-[1400px] mx-auto px-4 lg:px-page-margin flex items-center">
+            <div class="max-w-xl flex flex-col gap-5">
+              <span class="font-label text-label-lg uppercase text-warm-ivory border-b border-champagne-gold pb-1 self-start" data-design-text-token="label-lg">Autumn / Winter Atelier Edit</span>
+              <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-primary text-balance" data-design-text-token="display-lg">
+                Tailored Heritage for the Modern Wardrobe
+              </h1>
+              <p class="font-body text-body-lg text-warm-ivory text-pretty max-w-prose" data-design-text-token="body-lg">
+                Handloom mulberry silk, breathable organic linen, and sculpted silhouettes crafted in India for Men, Women, and Kids.
+              </p>
+              <div class="flex flex-wrap items-center gap-3 pt-2">
+                <a href="#men" data-component-id="button-hero-light" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-7 py-3.5 bg-surface text-on-surface border border-surface rounded-none font-label text-label-lg uppercase hover:bg-accent hover:text-on-accent hover:border-accent transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Shop Men</span>
+                </a>
+                <a href="#women" data-component-id="button-hero-outline" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-7 py-3.5 bg-deep-black/60 text-on-primary border border-on-primary rounded-none font-label text-label-lg uppercase hover:bg-on-primary hover:text-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Shop Women</span>
+                </a>
+                <a href="#kids" data-component-id="button-hero-gold" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-7 py-3.5 bg-deep-black/60 text-on-primary border border-champagne-gold rounded-none font-label text-label-lg uppercase hover:bg-champagne-gold hover:text-on-accent transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Shop Kids</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Men, Women & Kids Category Triptych -->
+      <section class="max-w-[1400px] mx-auto px-4 lg:px-page-margin py-section">
+        <div class="flex flex-wrap items-end justify-between gap-4 pb-6 border-b border-outline">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-md uppercase text-on-surface-variant" data-design-text-token="label-md">Curated Departments</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Shop by Collection</h2>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Crafted for every generation</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch pt-8">
+          <a id="men" href="#new-arrivals" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container border border-outline flex flex-col h-full transition-colors duration-state-change hover:border-primary">
+            <div class="aspect-[3/4] overflow-hidden bg-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdfvOdxe6vn_O7Mi-G-jhYieiHCui9zVW4eRUxFH9ayu_WJLTpZz9N0Dj8OQXgvHtxOhCaJ_kFZt8waxB_DsvzfBk-8XLsnkKNs_aUJ7-9s7eseRETzZaXBkzcA9SA6znVQVa0PxqX5Kqjy-QPm0Q6NQ3eu99Tr2tWriDLvft7VVcRFYXovThJQMD4MqKQLkCe8NeqMhLDDgWnlX7eEoGnyNt2eu3g5p6JrZyG4-EWPg" alt="Men&#39;s Tailored Collection" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+            </div>
+            <div class="p-6 flex items-center justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Men&#39;s Edit</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Bandhgalas, Linen Shirts &amp; Trousers</p>
+              </div>
+              <span class="material-symbols-outlined text-on-surface text-[22px]">arrow_forward</span>
+            </div>
+          </a>
+
+          <a id="women" href="#new-arrivals" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container border border-outline flex flex-col h-full transition-colors duration-state-change hover:border-primary">
+            <div class="aspect-[3/4] overflow-hidden bg-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDWNn46Te8EXwL9NND-5Xk95cBWl73zHTK3LemO-FGLVU6Ii652u7XNYspKOPomsnDvs2EINnHgj7i1eWh4wYXqDkim9U0ZdcrOQ2ROs20EB54GpaC_MdkS3kbfHLS7YDd9bOJFl4h-Zyk7damq3IIo6FYD5MinpEyMbEPwSCTRpk1yDx-u6J2ovCQyMmcBNwccgkTjwIo5rQzau_wIGx3h6gnKM8Q3C_30pk9AtHQ9FDkx" alt="Women&#39;s Couture Collection" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+            </div>
+            <div class="p-6 flex items-center justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Women&#39;s Couture</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Mulberry Silk Dresses &amp; Kurtis</p>
+              </div>
+              <span class="material-symbols-outlined text-on-surface text-[22px]">arrow_forward</span>
+            </div>
+          </a>
+
+          <a id="kids" href="#new-arrivals" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container border border-outline flex flex-col h-full transition-colors duration-state-change hover:border-primary">
+            <div class="aspect-[3/4] overflow-hidden bg-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDg0JINdGo5uEA8490gg9EE4w3RgZQKfS0fHaMXFCHtY1OKh_FnJ2Oe2Wrg-qfRCUD3t9vuXch6wUgbuCOgLyBJxePObpYrkGochg_we-ACHmM7-ucIP_jCbTL3qxVuy60-pSMh9fMjm-0dh001-WMOwC1iiv8CxwHXJmVPdHZKqmUKpxYemj9KiWn18-eof35sr0wv71qNVWgi7U0Gpfz6GfP4rZxrCQttqCqZyKKJAVo" alt="Kids&#39; Luxury Collection" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+            </div>
+            <div class="p-6 flex items-center justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Kids&#39; Atelier</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Organic Cotton Festive Wear</p>
+              </div>
+              <span class="material-symbols-outlined text-on-surface text-[22px]">arrow_forward</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 11-16. New Arrivals & Curated Collections (Tabbed Progressive Disclosure) -->
+      <section id="new-arrivals" class="bg-surface-container border-y border-outline py-section">
+        <div class="max-w-[1400px] mx-auto px-4 lg:px-page-margin">
+          <div class="flex flex-wrap items-end justify-between gap-6 pb-8">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-md uppercase text-on-surface-variant" data-design-text-token="label-md">Season 2026</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Curated Arrivals &amp; Icons</h2>
+            </div>
+
+            <!-- Collection Tabs -->
+            <div id="collection-tabs" class="flex flex-wrap items-center gap-2 border-b border-outline">
+              <button type="button" data-tab="new-arrivals" class="tab-btn px-4 py-2.5 border-b-2 border-primary font-label text-label-md uppercase text-on-surface">New Arrivals</button>
+              <button type="button" data-tab="best-sellers" class="tab-btn px-4 py-2.5 border-b-2 border-transparent font-label text-label-md uppercase text-on-surface-variant hover:text-on-surface">Best Sellers</button>
+              <button type="button" data-tab="trending" class="tab-btn px-4 py-2.5 border-b-2 border-transparent font-label text-label-md uppercase text-on-surface-variant hover:text-on-surface">Trending</button>
+              <button type="button" data-tab="luxury" class="tab-btn px-4 py-2.5 border-b-2 border-transparent font-label text-label-md uppercase text-on-surface-variant hover:text-on-surface">Luxury</button>
+            </div>
+          </div>
+
+          <!-- 4-Column Product Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Product 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface border border-outline flex flex-col h-full">
+              <div class="relative aspect-[3/4] bg-surface-container-high overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgdKdZeXVY_opIenZ3JsVAvu3EwlTMPtMQm_C70A-5Zilv4UDxfuLX9QL-h4BljQ62J2iwJ49R7HO42ZHgU6b853ECiOaAkSeSvWy1sZUJ-ZdstikUDMDMfeTS9T5mhFJBzNjY4wzbDMosz4SSygmTCiB_frXL_O-K9H9VI3GheLyn7FYdnMu6Fg19C4qpDqd7tGjQsa-nLPXj_8pm9B3ueXGVpg4xDjrplwisW1tgxn5LmMilPqy-WQ" alt="Ivory Raw Silk Shirt" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+                <span class="absolute top-3 left-3 px-2.5 py-1 bg-primary text-on-primary font-label text-label-sm uppercase" data-design-text-token="label-sm">New</span>
+                <button type="button" aria-label="Save to Wishlist" class="absolute top-3 right-3 w-9 h-9 bg-surface text-on-surface border border-outline rounded-full flex items-center justify-center hover:border-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]">favorite</span>
+                </button>
+              </div>
+              <div class="p-4 flex flex-col gap-2 flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Men · Shirts</span>
+                  <div class="flex items-center gap-1">
+                    <span class="material-symbols-outlined text-accent text-[14px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                    <span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">4.9</span>
+                  </div>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Ivory Raw Silk Shirt</h3>
+                <div class="flex items-center gap-1.5 pt-1">
+                  <span class="w-3.5 h-3.5 rounded-full bg-warm-ivory border border-outline-strong" title="Ivory"></span>
+                  <span class="w-3.5 h-3.5 rounded-full bg-deep-black border border-outline-strong" title="Deep Black"></span>
+                  <span class="font-body text-body-sm text-on-surface-variant pl-1" data-design-text-token="body-sm">S, M, L, XL</span>
+                </div>
+                <div class="flex items-baseline gap-2.5 mt-auto pt-2">
+                  <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">₹6,950</span>
+                  <span class="font-body text-body-sm text-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">₹8,500</span>
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">18% OFF</span>
+                </div>
+              </div>
+              <footer class="px-4 pb-4 pt-2 border-t border-outline flex items-center gap-2">
+                <button type="button" class="add-to-bag-btn flex-1 py-2.5 bg-primary text-on-primary font-label text-label-md uppercase hover:bg-charcoal transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Bag</span>
+                </button>
+                <button type="button" aria-label="Quick View" class="px-3 py-2.5 border border-outline text-on-surface hover:border-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]">visibility</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface border border-outline flex flex-col h-full">
+              <div class="relative aspect-[3/4] bg-surface-container-high overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCD-XhX1XCPXNg_J0_2fXVbeRdg1v7rwopbGAWWlPViXIYwnlIBwhH6av2RV99t5vmZafqbjYwfWv1uF6-Wwvc7F6xfkwb-I_DmpgvY8IpWypH0qucIe72K86azUwAxUCQSx9He4VRPugI5h-V2SjPJIq8Lye50Byefho3NJWXs0dHyVaUgCd2qUmTJko1B8N91NA4Rcf6wbYJaLonal2NWbxsYeLSO3B9WevuVhyRckexGEobY1BS_rA" alt="Noir &amp; Gold Silk Gown" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+                <span class="absolute top-3 left-3 px-2.5 py-1 bg-accent text-on-accent font-label text-label-sm uppercase" data-design-text-token="label-sm">Atelier</span>
+                <button type="button" aria-label="Save to Wishlist" class="absolute top-3 right-3 w-9 h-9 bg-surface text-on-surface border border-outline rounded-full flex items-center justify-center hover:border-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]">favorite</span>
+                </button>
+              </div>
+              <div class="p-4 flex flex-col gap-2 flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Women · Evening</span>
+                  <div class="flex items-center gap-1">
+                    <span class="material-symbols-outlined text-accent text-[14px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                    <span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">5.0</span>
+                  </div>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Noir &amp; Gold Silk Gown</h3>
+                <div class="flex items-center gap-1.5 pt-1">
+                  <span class="w-3.5 h-3.5 rounded-full bg-deep-black border border-outline-strong" title="Deep Black"></span>
+                  <span class="w-3.5 h-3.5 rounded-full bg-champagne-gold border border-outline-strong" title="Champagne Gold"></span>
+                  <span class="font-body text-body-sm text-on-surface-variant pl-1" data-design-text-token="body-sm">XS, S, M, L</span>
+                </div>
+                <div class="flex items-baseline gap-2.5 mt-auto pt-2">
+                  <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">₹24,500</span>
+                  <span class="font-body text-body-sm text-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">₹29,000</span>
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">15% OFF</span>
+                </div>
+              </div>
+              <footer class="px-4 pb-4 pt-2 border-t border-outline flex items-center gap-2">
+                <button type="button" class="add-to-bag-btn flex-1 py-2.5 bg-primary text-on-primary font-label text-label-md uppercase hover:bg-charcoal transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Bag</span>
+                </button>
+                <button type="button" aria-label="Quick View" class="px-3 py-2.5 border border-outline text-on-surface hover:border-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]">visibility</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface border border-outline flex flex-col h-full">
+              <div class="relative aspect-[3/4] bg-surface-container-high overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD257Ihdpigob6CzjZMbUn2BuVFondRi7W5KBKb5ekWTRwKoTeW_MgaLNq6hUypPJFlszofxZdvES87Q6-ODHpyO489RvHWbt8e1ZTf7RTgwqCE0eJLFaOAQNFJDhmNOtGsQjUtlps1DV1i6wQgrBaa8ZdaNP5yoSZEgACixQPEauRCYbmkvU-BYnBQ6Twqqfu8cBNIUgwPbkMXvV4n5X_IFMTOgQudBhWyftuaXYoV90IYNhSldDdtNQ" alt="Merino Wool Blazer" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+                <span class="absolute top-3 left-3 px-2.5 py-1 bg-primary text-on-primary font-label text-label-sm uppercase" data-design-text-token="label-sm">Best Seller</span>
+                <button type="button" aria-label="Save to Wishlist" class="absolute top-3 right-3 w-9 h-9 bg-surface text-on-surface border border-outline rounded-full flex items-center justify-center hover:border-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]">favorite</span>
+                </button>
+              </div>
+              <div class="p-4 flex flex-col gap-2 flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Men · Formal</span>
+                  <div class="flex items-center gap-1">
+                    <span class="material-symbols-outlined text-accent text-[14px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                    <span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">4.8</span>
+                  </div>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Merino Wool Blazer</h3>
+                <div class="flex items-center gap-1.5 pt-1">
+                  <span class="w-3.5 h-3.5 rounded-full bg-deep-black border border-outline-strong" title="Deep Black"></span>
+                  <span class="w-3.5 h-3.5 rounded-full bg-charcoal border border-outline-strong" title="Charcoal"></span>
+                  <span class="font-body text-body-sm text-on-surface-variant pl-1" data-design-text-token="body-sm">38, 40, 42, 44</span>
+                </div>
+                <div class="flex items-baseline gap-2.5 mt-auto pt-2">
+                  <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">₹18,900</span>
+                  <span class="font-body text-body-sm text-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">₹22,500</span>
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">16% OFF</span>
+                </div>
+              </div>
+              <footer class="px-4 pb-4 pt-2 border-t border-outline flex items-center gap-2">
+                <button type="button" class="add-to-bag-btn flex-1 py-2.5 bg-primary text-on-primary font-label text-label-md uppercase hover:bg-charcoal transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Bag</span>
+                </button>
+                <button type="button" aria-label="Quick View" class="px-3 py-2.5 border border-outline text-on-surface hover:border-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]">visibility</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface border border-outline flex flex-col h-full">
+              <div class="relative aspect-[3/4] bg-surface-container-high overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBSnKxEpVV-376lkF7v6mHqUhdZuOmaPhNIZb7pLua0ej_GUu9BX5D-TNVv1JSkD5G3fVMZRqd_32DyABiI-73OvY6D9KzxGK1FTeNbV_czHX5qt5YxPA4wdidCkvebstr7SC9QuW8h5wvq9UnXz0ZmSk_fmE9m11b2NoPLJUi1Cm-JHI2I_sfI2ai9F4CwwfAmcdVK_U6nUwDRtMyKEW8qxG2wJj-aH3eQ7qA2Ffc3WDsbBXFNGXhZNw" alt="Kids Zari Kurta Set" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+                <span class="absolute top-3 left-3 px-2.5 py-1 bg-primary text-on-primary font-label text-label-sm uppercase" data-design-text-token="label-sm">Festive</span>
+                <button type="button" aria-label="Save to Wishlist" class="absolute top-3 right-3 w-9 h-9 bg-surface text-on-surface border border-outline rounded-full flex items-center justify-center hover:border-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]">favorite</span>
+                </button>
+              </div>
+              <div class="p-4 flex flex-col gap-2 flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Kids · Ethnic</span>
+                  <div class="flex items-center gap-1">
+                    <span class="material-symbols-outlined text-accent text-[14px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                    <span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">4.9</span>
+                  </div>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Kids Zari Kurta Set</h3>
+                <div class="flex items-center gap-1.5 pt-1">
+                  <span class="w-3.5 h-3.5 rounded-full bg-warm-ivory border border-outline-strong" title="Warm Ivory"></span>
+                  <span class="font-body text-body-sm text-on-surface-variant pl-1" data-design-text-token="body-sm">2Y–12Y</span>
+                </div>
+                <div class="flex items-baseline gap-2.5 mt-auto pt-2">
+                  <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">₹4,250</span>
+                  <span class="font-body text-body-sm text-on-surface-variant line-through tabular-nums" data-design-text-token="body-sm">₹5,000</span>
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">15% OFF</span>
+                </div>
+              </div>
+              <footer class="px-4 pb-4 pt-2 border-t border-outline flex items-center gap-2">
+                <button type="button" class="add-to-bag-btn flex-1 py-2.5 bg-primary text-on-primary font-label text-label-md uppercase hover:bg-charcoal transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Add to Bag</span>
+                </button>
+                <button type="button" aria-label="Quick View" class="px-3 py-2.5 border border-outline text-on-surface hover:border-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]">visibility</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 17-18. Promotional Campaign Banner & Brand Story -->
+      <section id="atelier" class="max-w-[1400px] mx-auto px-4 lg:px-page-margin py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center bg-surface-container border border-outline">
+          <div class="lg:col-span-7 h-[320px] lg:h-[460px] overflow-hidden bg-deep-black">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTbSq9p4_uxx9WQlF8VT5GWN_xjwSsClM_EXFSca0gEscX8LMdU800KBVLI0YZzHmL3203Tk-u58MGQ_ZesQkZlmC0CsxkvJ6Maz6l7CX4qKZREo9o-oXa1Ek04skwmbfRqKGe2UK6qhWM437PGJw7o-aZuAj5l_Z1aYcX-FPqJwJH72D274jECKyrNpMBife5TGOSYlPPw3kO09NuOo89tnO5GEGRlwhmjwm6ssgqVF3A8hUQJoTj" alt="Master artisan draping silk at the LUXE THREADS Atelier" class="w-full h-full object-cover">
+          </div>
+          <div class="lg:col-span-5 p-6 lg:p-10 flex flex-col gap-5">
+            <span class="font-label text-label-md uppercase text-on-surface-variant" data-design-text-token="label-md">The Atelier Story</span>
+            <h2 class="font-display text-display-md-mobile lg:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+              Indian Handloom Meets Architectural Tailoring
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Every LUXE THREADS garment is cut in small numbered runs using ethically sourced Varanasi mulberry silk, Giza cotton, and fine merino wool. Designed in Mumbai for wardrobes that outlast seasons.
+            </p>
+            <div class="pt-2">
+              <a href="#new-arrivals" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-8 py-3.5 bg-primary text-on-primary border border-primary rounded-none font-label text-label-lg uppercase hover:bg-charcoal transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore Atelier</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 19. Customer Testimonials -->
+      <section class="bg-primary text-on-primary py-section">
+        <div class="max-w-[1400px] mx-auto px-4 lg:px-page-margin flex flex-col gap-8">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-md uppercase text-champagne-gold" data-design-text-token="label-md">Client Voices</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-primary" data-design-text-token="headline-lg">Trusted Across India</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="border border-charcoal p-6 flex flex-col justify-between gap-4 bg-deep-black">
+              <p class="font-body text-body-md text-warm-ivory text-pretty" data-design-text-token="body-md">
+                “The drape of the Noir &amp; Gold Silk Gown rivals international couture houses. Arrived in Mumbai in 24 hours in bespoke garment packaging.”
+              </p>
+              <div class="pt-2 border-t border-charcoal flex items-center justify-between">
+                <span class="font-title text-title-md text-on-primary" data-design-text-token="title-md">Ananya Kapoor</span>
+                <span class="font-label text-label-sm uppercase text-champagne-gold" data-design-text-token="label-sm">Mumbai</span>
+              </div>
+            </article>
+            <article class="border border-charcoal p-6 flex flex-col justify-between gap-4 bg-deep-black">
+              <p class="font-body text-body-md text-warm-ivory text-pretty" data-design-text-token="body-md">
+                “My tailored Ivory Linen Bandhgala fits like a bespoke Savile Row piece. Breathable, crisp, and understated.”
+              </p>
+              <div class="pt-2 border-t border-charcoal flex items-center justify-between">
+                <span class="font-title text-title-md text-on-primary" data-design-text-token="title-md">Rohan Malhotra</span>
+                <span class="font-label text-label-sm uppercase text-champagne-gold" data-design-text-token="label-sm">New Delhi</span>
+              </div>
+            </article>
+            <article class="border border-charcoal p-6 flex flex-col justify-between gap-4 bg-deep-black">
+              <p class="font-body text-body-md text-warm-ivory text-pretty" data-design-text-token="body-md">
+                “The Kids Zari Cotton Kurta Set is extraordinarily soft—zero itchiness for my son during a full-day wedding celebration.”
+              </p>
+              <div class="pt-2 border-t border-charcoal flex items-center justify-between">
+                <span class="font-title text-title-md text-on-primary" data-design-text-token="title-md">Meera Krishnan</span>
+                <span class="font-label text-label-sm uppercase text-champagne-gold" data-design-text-token="label-sm">Bengaluru</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 20-21. Instagram Lookbook & Newsletter -->
+      <section class="max-w-[1400px] mx-auto px-4 lg:px-page-margin py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-md uppercase text-on-surface-variant" data-design-text-token="label-md">@luxethreads.in</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Seen in LUXE THREADS</h2>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <div class="aspect-[3/4] overflow-hidden border border-outline bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDWNn46Te8EXwL9NND-5Xk95cBWl73zHTK3LemO-FGLVU6Ii652u7XNYspKOPomsnDvs2EINnHgj7i1eWh4wYXqDkim9U0ZdcrOQ2ROs20EB54GpaC_MdkS3kbfHLS7YDd9bOJFl4h-Zyk7damq3IIo6FYD5MinpEyMbEPwSCTRpk1yDx-u6J2ovCQyMmcBNwccgkTjwIo5rQzau_wIGx3h6gnKM8Q3C_30pk9AtHQ9FDkx" alt="Lookbook 1" class="w-full h-full object-cover">
+              </div>
+              <div class="aspect-[3/4] overflow-hidden border border-outline bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdfvOdxe6vn_O7Mi-G-jhYieiHCui9zVW4eRUxFH9ayu_WJLTpZz9N0Dj8OQXgvHtxOhCaJ_kFZt8waxB_DsvzfBk-8XLsnkKNs_aUJ7-9s7eseRETzZaXBkzcA9SA6znVQVa0PxqX5Kqjy-QPm0Q6NQ3eu99Tr2tWriDLvft7VVcRFYXovThJQMD4MqKQLkCe8NeqMhLDDgWnlX7eEoGnyNt2eu3g5p6JrZyG4-EWPg" alt="Lookbook 2" class="w-full h-full object-cover">
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-6 bg-surface-container border border-outline p-6 lg:p-12 flex flex-col gap-5">
+            <span class="font-label text-label-md uppercase text-on-surface-variant" data-design-text-token="label-md">Private Client List</span>
+            <h2 class="font-display text-display-md-mobile lg:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+              Receive Early Access to Limited Capsules
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Subscribe for private trunk show invitations, seasonal lookbooks, and ₹1,500 welcome privilege on your first order.
+            </p>
+            <form id="newsletter-form" class="flex flex-col sm:flex-row items-center gap-3 pt-2">
+              <input type="email" required placeholder="Enter your email address" aria-label="Email address for newsletter" class="flex-1 px-4 py-3.5 bg-surface border border-outline-strong rounded-none font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary focus:ring-0">
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-8 py-3.5 bg-primary text-on-primary border border-primary rounded-none font-label text-label-lg uppercase hover:bg-charcoal transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Subscribe</span>
+              </button>
+            </form>
+            <p id="newsletter-status" class="hidden font-body text-body-sm text-success" data-design-text-token="body-sm">
+              Welcome to the LUXE THREADS Private Client List.
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 22. Complete Footer -->
+    <footer class="bg-surface-container border-t border-outline pt-14 pb-8">
+      <div class="max-w-[1400px] mx-auto px-4 lg:px-page-margin">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-12 border-b border-outline">
+          <div class="md:col-span-4 flex flex-col gap-3">
+            <span class="font-display text-headline-md text-on-surface tracking-widest uppercase" data-design-text-token="headline-md">LUXE THREADS</span>
+            <p class="font-body text-body-sm text-on-surface-variant max-w-xs" data-design-text-token="body-sm">
+              Wear Elegance. Live Luxury. India’s destination for modern architectural tailoring and heirloom fabrics.
+            </p>
+          </div>
+          <div class="md:col-span-2 flex flex-col gap-2.5">
+            <h3 class="font-label text-label-md uppercase text-on-surface" data-design-text-token="label-md">Collections</h3>
+            <a href="#men" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Men&#39;s Wear</a>
+            <a href="#women" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Women&#39;s Wear</a>
+            <a href="#kids" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Kids&#39; Wear</a>
+            <a href="#new-arrivals" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">New Arrivals</a>
+          </div>
+          <div class="md:col-span-3 flex flex-col gap-2.5">
+            <h3 class="font-label text-label-md uppercase text-on-surface" data-design-text-token="label-md">Client Care</h3>
+            <a href="#track" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Track Your Order</a>
+            <a href="#returns" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Returns &amp; Exchanges</a>
+            <a href="#sizing" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Size Guide</a>
+            <a href="#support" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">WhatsApp Concierge</a>
+          </div>
+          <div class="md:col-span-3 flex flex-col gap-2.5">
+            <h3 class="font-label text-label-md uppercase text-on-surface" data-design-text-token="label-md">Flagship Atelier</h3>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Kala Ghoda, Fort, Mumbai 400001</p>
+            <p class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">concierge@luxethreads.in</p>
+            <p class="font-label text-label-sm uppercase text-on-surface pt-1" data-design-text-token="label-sm">Secured by Razorpay · GST Invoice</p>
+          </div>
+        </div>
+        <div class="pt-6 flex flex-wrap items-center justify-between gap-4">
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">© 2026 LUXE THREADS India Pvt. Ltd. All rights reserved.</p>
+          <p class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">INR (₹) · English</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById('desktop-search-input');
+      const suggestions = document.getElementById('search-suggestions');
+      if (searchInput && suggestions) {
+        searchInput.addEventListener('focus', () => suggestions.classList.remove('hidden'));
+        searchInput.addEventListener('blur', () => setTimeout(() => suggestions.classList.add('hidden'), 150));
+      }
+
+      const tabButtons = document.querySelectorAll('.tab-btn');
+      tabButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          tabButtons.forEach((b) => {
+            b.classList.remove('border-primary', 'text-on-surface');
+            b.classList.add('border-transparent', 'text-on-surface-variant');
+          });
+          btn.classList.add('border-primary', 'text-on-surface');
+          btn.classList.remove('border-transparent', 'text-on-surface-variant');
+        });
+      });
+
+      let bagCount = 2;
+      const bagBadge = document.getElementById('bag-count');
+      document.querySelectorAll('.add-to-bag-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          bagCount += 1;
+          if (bagBadge) bagBadge.textContent = String(bagCount);
+          const span = btn.querySelector('span');
+          if (span) {
+            const prev = span.textContent;
+            span.textContent = 'Added to Bag';
+            setTimeout(() => { span.textContent = prev; }, 1200);
+          }
+        });
+      });
+
+      const newsletterForm = document.getElementById('newsletter-form');
+      const newsletterStatus = document.getElementById('newsletter-status');
+      if (newsletterForm && newsletterStatus) {
+        newsletterForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          newsletterStatus.classList.remove('hidden');
+          newsletterForm.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
