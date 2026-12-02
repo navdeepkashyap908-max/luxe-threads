@@ -1,6 +1,20 @@
 # LUXE THREADS — Editorial Luxury E-Commerce Platform
 
-Full-stack e-commerce web application built from Google Stitch UI designs, featuring a **React + Vite + Tailwind CSS** frontend and a **Node.js + Express.js + MongoDB** backend.
+> *Wear Elegance. Live Luxury.*
+
+## Overview
+
+**LUXE THREADS** is a full-stack luxury fashion e-commerce web application crafted with an editorial minimalist aesthetic—pairing high-contrast serif typography (`Playfair Display`) and crisp geometric sans-serif (`Raleway`) on warm ivory and deep black surfaces. Built for discerning shoppers in India (INR ₹), the platform spans curated Men's, Women's, and Kids' collections alongside an interactive Product Detail experience and authenticated client services.
+
+### Key Features
+- **Editorial Storefront (`/`)**: Hero campaign banner, department collections triptych (Men's Edit, Women's Couture, Kids' Atelier), tabbed product showcase (*New Arrivals*, *Best Sellers*, *Trending*, *Luxury*), live search with trending suggestions, Atelier story, client testimonials, lookbook, and newsletter subscription.
+- **Product Detail Page (`/product/:slug`)**: Multi-angle image gallery with zoom toggle, color & size selectors with stock status, collapsible Atelier Size Guide, quantity stepper, Indian 6-digit PIN code delivery & COD checker, material/care accordions, client reviews, and *Frequently Styled Together* recommendations.
+- **Client Account & Persistence**: JWT-based registration and sign-in (`bcryptjs` password hashing), persistent shopping bag and wishlist synced to MongoDB, and authenticated *Styling & Tailoring Notes* (full CRUD).
+
+### Tech Stack
+- **Frontend**: React, Vite, Tailwind CSS v3, React Router
+- **Backend**: Node.js, Express.js, Mongoose (MongoDB), JWT, `bcryptjs`, `express-validator`
+- **Deployment**: Vercel (Frontend) + Render (Backend) + MongoDB Atlas (Database)
 
 ---
 
